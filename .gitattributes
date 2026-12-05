@@ -1,0 +1,13 @@
+# Car bundles are binary containers: never let git touch their bytes.
+* -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.avif binary
+bnr34/bnr34 binary
+
+*.md text eol=lf
+*.txt text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
